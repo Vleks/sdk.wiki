@@ -17,10 +17,13 @@ Vleks uses the same Git workflow described at http://nvie.com/posts/a-successful
 These are not assigned to a specific version, but they will likely be included sometime in the future.
 
 - [ ] Push new orders to Vleks
-- [ ] Adding List Count endpoints to fetch amount of Products and Orders<br />(scheduled for release in 2.1.0)
-- [ ] Create Mock objects to enhance development with fixed responses<br />(scheduled for release in 2.1.0)
 
 ## Project history
+
+### Version 2.1.0 (Released February 8, 2018)
+
+- [x] Adding List Count endpoints to fetch amount of Products and Orders
+- [x] Create Mock objects to enhance development with fixed responses
 
 ### Version 2.0.0 (Released February 8, 2018)
 
