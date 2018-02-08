@@ -25,7 +25,7 @@ These are not assigned to a specific version, but they will likely be included s
 - [x] Updated the Order Details
 - [x] Expanded exception management
 - [x] Updated authentication to match new API requirements
-- [x] Added reties on service failure
+- [x] Added retries on service failure
 
 ### Version 1.0.0 (Released February 2, 2018)
 
